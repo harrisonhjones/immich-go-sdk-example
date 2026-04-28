@@ -1,7 +1,7 @@
 # immich-go-sdk-example
 
 Example usage of
-[harrisonhjones.com/immich-go-sdk/sdk](harrisonhjones.com/immich-go-sdk/sdk).
+[harrisonhjones.com/immich-go-sdk/sdk](https://github.com/harrisonhjones/immich-go-sdk).
 
 ## Running the example
 
