@@ -16,7 +16,7 @@ import (
 	"log"
 	"os"
 
-	immich "harrisonhjones.com/immich-go-sdk/sdk"
+	immich "harrisonhjones.com/immich-go-sdk/v4/sdk"
 )
 
 func main() {
